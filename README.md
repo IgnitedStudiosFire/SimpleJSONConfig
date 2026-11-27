@@ -1,5 +1,7 @@
 ![SimpleJSONConfig](https://i.imgur.com/KKHCUTt.png)
 
+Docs and download: https://ignitedstudios.dev/free/simplejsonconfig
+
 
 ## Main features:
 
